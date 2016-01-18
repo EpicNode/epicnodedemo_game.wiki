@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\*multiplier optional  
 &nbsp;&nbsp;&nbsp;&nbsp;**game.hp_loss(pos, damage, color)**    displays a visable number for damage  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\*color is optional  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\*uses standard minetest colorize string ex=> "#FF00FF:200"  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\*uses standard minetest colorize string ex=> **"#FF00FF:200"**  
 &nbsp;&nbsp;&nbsp;&nbsp;**game.get_time()**    gets ingame time  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\*returns "hh:mm", "am/pm"  
 &nbsp;&nbsp;&nbsp;&nbsp;**game.damage_player(player, damage, lvl)**    damages player  
