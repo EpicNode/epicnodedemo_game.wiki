@@ -15,3 +15,8 @@
 <p>**Orcs are a very large and primal race known for their savagery.**  
 &nbsp;&nbsp;&nbsp;&nbsp;* physics: speed = 1.0, jump = 1.0, gravity = 1.0  
 &nbsp;&nbsp;&nbsp;&nbsp;* armor_groups: fleshy = 100  </p>
+* **Dwarf**
+![Dwarfs](http://i.imgur.com/jFRmJUV.png)
+<p>**Dwarfs may be samll in size but they are very smart indeed.**  
+&nbsp;&nbsp;&nbsp;&nbsp;* physics: speed = 0.9, jump = 1.0, gravity = 1.0  
+&nbsp;&nbsp;&nbsp;&nbsp;* armor_groups: fleshy = 110  </p>
