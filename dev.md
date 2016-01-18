@@ -23,6 +23,17 @@
 &nbsp;&nbsp;&nbsp;&nbsp;*game.add_exp(player, amount, lvl, divider)*    adds exp to a player  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\*optional lvl adds extra exp if lvl is higher than players (input lvl of mob or other player)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\*optional divider to be used to divide exp by divider (must input lvl as nil to use)  
+&nbsp;&nbsp;&nbsp;&nbsp;*game.set_pvp(name, param)*    sets a players pvp status (param is a boolean)    
+&nbsp;&nbsp;&nbsp;&nbsp;*game.register_race(race, def, list)*    registers new race  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;def={  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mesh = "<model_name>",  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;texture = {"<texture>"},  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;collisionbox = <standard_format_collision_box>,  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;physics = {speed=<int>, jump=<int>, gravity=<int>},  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;armor_groups = {<group>=<int>},  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;size = {x=<int>, y = <int>, z = <int>},  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}  
+
 
 
 
