@@ -25,3 +25,8 @@
 <p>**Elves are one of the oldest know races, they are wise but yet very strong.**  
 &nbsp;&nbsp;&nbsp;&nbsp;* physics: speed = 1.0, jump = 1.0, gravity = 1.0  
 &nbsp;&nbsp;&nbsp;&nbsp;* armor_groups: fleshy = 100  </p>
+* **Symbian**
+![Symbians](http://i.imgur.com/wy4XARy.png)
+<p>**Very little is known about this race, they are mysterious yet powerful.**  
+&nbsp;&nbsp;&nbsp;&nbsp;* physics: speed = 1.2, jump = 1.1, gravity = 1.0  
+&nbsp;&nbsp;&nbsp;&nbsp;* armor_groups: fleshy = 90  </p>
