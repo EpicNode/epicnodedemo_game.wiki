@@ -1,2 +1,4 @@
-#Welcome to the epicnod_game wiki!
-![EpicNode](http://i.imgur.com/A3hnYMy.png)
+#**EpicNode wiki**  
+![EpicNode](http://i.imgur.com/A3hnYMy.png)  
+##**Pages**  
+[**Character races**](https://github.com/EpicNode/epicnodedemo_game/wiki/Races)  
