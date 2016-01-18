@@ -1,4 +1,4 @@
 #**EpicNode wiki**  
-![EpicNode](http://i.imgur.com/A3hnYMy.png)  
+![EpicNode](http://i.imgur.com/uu9tlW9.png)  
 ##**Pages**  
 [**Character races**](https://github.com/EpicNode/epicnodedemo_game/wiki/Races)  
