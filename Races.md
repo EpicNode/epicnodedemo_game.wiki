@@ -30,3 +30,8 @@
 <p>**Very little is known about this race, they are mysterious yet powerful.**  
 &nbsp;&nbsp;&nbsp;&nbsp;* physics: speed = 1.2, jump = 1.1, gravity = 1.0  
 &nbsp;&nbsp;&nbsp;&nbsp;* armor_groups: fleshy = 90  </p>
+* **Nymph**
+![Nymphs](http://i.imgur.com/ostubUa.png)
+<p>**Nymphs are a very magical race with a strange tempermental behavior.**  
+&nbsp;&nbsp;&nbsp;&nbsp;* physics: speed = 1.2, jump = 1.3, gravity = 1.0  
+&nbsp;&nbsp;&nbsp;&nbsp;* armor_groups: fleshy = 115  </p>
